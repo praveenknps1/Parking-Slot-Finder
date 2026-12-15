@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import Dashboard from "./components/Dashboard";
+import Dashboard from "./components/Dashboard.jsx";
 
 const initialSlots = [
   { id: "A1", status: "available" },
