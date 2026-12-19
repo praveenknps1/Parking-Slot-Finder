@@ -1,8 +1,8 @@
-import React from 'react';
-import SlotGrid from './SlotGrid';
+import React from "react";
+import SlotCard from "./SlotCard";
 
-const SlotGrid = () =>{
-    const slots = [
+const SlotGrid = () => {
+  const slots = [
     { id: "A1", status: "available" },
     { id: "A2", status: "occupied" },
     { id: "A3", status: "available" },
@@ -28,14 +28,13 @@ const SlotGrid = () =>{
     { id: "D5", status: "available" },
   ];
 
-
-  return(
-    <div className="grid grid-cols-5 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
-         {slots.map((slot) => (
+  return (
+    <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
+      {slots.map((slot) => (
         <SlotCard key={slot.id} slot={slot} />
       ))}
     </div>
   );
-
-
 };
+
+export default SlotGrid;

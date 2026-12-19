@@ -1,4 +1,6 @@
 import React from "react";
+import SlotGrid from "./SlotGrid";
+import BookingModal from "./BookingModal";
 
 const Dashboard = () => {
 
